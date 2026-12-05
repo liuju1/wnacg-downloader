@@ -1,3 +1,9 @@
+2026年12月5日   更新V2
+
+之前UP已经停止更新。我继续更新维护。
+
+
+
 2026年9月26日 目前有效
 之前up一直不修复。只能自己修复。直接去下载V1.1，
 <img width="1224" height="496" alt="image" src="https://github.com/user-attachments/assets/9689b2c6-728b-4cac-b8b4-8faa637e324a" />
